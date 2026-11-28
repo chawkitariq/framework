@@ -19,6 +19,7 @@ D'autres thèmes viendront s'ajouter.
 | Règles de travail générales (comprendre la demande, déboguer, actions externes ou destructives, rapports) | `dev-framework` : `agent-workflow-lessons` |
 | Piloter une équipe de sous-agents sur un chantier multi-fichiers | `dev-framework` : `agent-team-orchestration` |
 | SEO technique d'un site ou d'une landing | `dev-framework` : `technical-seo` |
+| Transactions, invariants métier, plafonds numériques, tests de concurrence, compte démo en dev | `dev-framework` : `backend-data-integrity` |
 | Construire une landing page premium | `uiux-framework` : `premium-landing-workflow` |
 | Vérifier un rendu visuel (web, 3D, vidéo) sur le rendu réel | `uiux-framework` : `visual-verification` |
 | Choisir où héberger (gratuit ou peu cher) | `ops-framework` : `free-hosting-architecture` |
